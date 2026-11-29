@@ -9,3 +9,7 @@ AWS services are an important part of [[cloud-computing/index|Cloud Computing]] 
 ## AWS Image
 
 ![[assets/download.png]]
+
+## AWS PDF
+
+![[assets/Maximize Your Cloud Savings With Automation.pdf]]
